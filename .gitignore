@@ -5,4 +5,4 @@ __pycache__/
 .dvc/tmp
  svcaccount.yaml
  inference.yaml
- .venv
+ .venv/
